@@ -74,7 +74,7 @@ def call_openai_api(user_message):
     client = OpenAI(api_key=os.environ.get('OPENAI_API_KEY'))
 
     response = client.chat.completions.create(
-        model="gpt-4o",
+        model="gpt-5.6-terra",
         messages=[
             {"role": "system", "content": "你是一個友善的 AI 助手，用繁體中文回答問題。"},
             {"role": "user", "content": user_message}
@@ -90,7 +90,7 @@ def call_google_api(user_message):
     """使用 Google Gemini API"""
     genai.configure(api_key=os.environ.get('GOOGLE_API_KEY'))
 
-    model = genai.GenerativeModel('gemini-1.5-flash')
+    model = genai.GenerativeModel('gemini-3.5-flash')
 
     chat = model.start_chat(history=[])
     response = chat.send_message(

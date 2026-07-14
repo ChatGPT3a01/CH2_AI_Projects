@@ -108,7 +108,7 @@ python app.py
 ## 技術棧
 
 - **後端**: Python, Flask
-- **AI**: OpenAI API (GPT-4)
+- **AI**: OpenAI API (GPT-5.6 Terra)
 - **前端**: HTML, CSS, JavaScript
 - **部署**: Netlify / Heroku / Render
 
